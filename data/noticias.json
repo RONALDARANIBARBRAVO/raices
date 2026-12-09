@@ -1,0 +1,172 @@
+{
+  "noticias": [
+    {
+      "id": "huaylia-antabambina",
+      "titulo": "Calidad y elegancia en la Huaylia antabambina",
+      "categoria": "Tradiciones",
+      "fecha": "2026-11-18",
+      "autor": "Redacción Raíces",
+      "imagen": "imagenes/pastores1.jpg",
+      "resumen": "En la provincia de Antabamba-Apurímac-Perú, realizan la festividad de la Huaylia como máxima expresión cultural de los pueblos andinos.",
+      "destacada": true,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "En la provincia de Antabamba-Apurímac-Perú, realizan la festividad de la HUAYLIA, como máxima EXPRESIÓN CULTURAL de los PUEBLOS ANDINOS, en especial en la capital de la Provincia de Antabamba y en sus distritos: (Juan Espinoza Medrano-Mollebamba, Huaquirca, Sabayno, Oropesa-Totora, Pachaconas, Ayahuay) y centros poblados de: (Calcauso, Silco, Vito, Santa Rosa, Matara, Antilla, Huancaray, Chuñohuacho), y otros."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todos los años en los meses de diciembre y enero, celebran LA HUAYLIA, festividad tradicional comúnmente conocido como la navidad, que consiste en la veneración y adoración del nacimiento del niño Jesús, con evidente influencia de las creencias y costumbres de los colonizadores occidentales de la península ibérica."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Huyalía, constituye a la vez la manifestación cultural, ritualidad y reverencia al maíz y la Pachamama, en cuya festividad los pobladores y comuneros expresan su alegría bailando y cantando, coincidiendo esta época con el solsticio de verano que viene a ser la época de la siembra. Los agricultores procuran escoger y elegir los mejores granos del maíz para la semilla que brotara de las tierras de cultivo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta época, los agricultores planifican sus objetivos de sus labores para para el nuevo ciclo agrícola, conforme a la experiencia que han adquirido desde sus ancestros, en las celebraciones de la festividad de la HUAYLÍA, las damas y los varones como parte de la ritualidad con muchas devoción y emoción compiten, cantando alegres canciones venerando al “salvador” y bailan al ritmo de las canciones que entonan en grupo, sincronizando y conjugando para demostrar que los bailarines y su agrupación se diferencien por barrio o carguyoc cada cual presentando mejor vestimenta y coreografía, del cual el público tendrá que ser el juez y los podrá calificar al mejor y pésimo mayordomo y la calidad de participación de los bailarines."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se observan en estas celebraciones festivas, en el cual el día 28 de diciembre representan el SARA CUTIPAY, como un homenaje al MAÍZ y a la PACHAMAMA, por los frutos que nos entrega cada año la naturaleza, y por añadidura nos da vida, felicidad, digno de reconocimiento a la madre tierra, que es parte de la cosmovisión andina."
+        },
+        {
+          "tipo": "imagen",
+          "src": "imagenes/pastores2.jpg"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la actualidad el día 27 de diciembre los pobladores acostumbran armar un improvisado cuadrilátero para enfrentarse en peleas reñidas a puños, donde participan la Policía Nacional a modo de control y apoyo al orden, los bailarines de la Huaylia, cada uno de ellos buscan a un rival para retarlos en especial “si tuvieron alguna riña con anterioridad a la festividad”; esta modalidad burda copia de pueblos del Cuzco, introducido por desconocimiento de la historia de los orígenes del poblador antabambino, por las generaciones en las últimas décadas y que erróneamente afirman o creen que es una costumbre ancestral, además de publicitar esta falsedad por los medios de difusión y dicen que “vienen practicando de generación en generación”, lo cual es absurdo no refleja la realidad ni los acontecimientos históricos de nuestro pueblo, más bien se considera una ofensa a la expresión de la identidad del poblador antabambino."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En las décadas anteriores, existían riñas espontáneas y esporádicas, no habían retos, mas bien se observaban las características de la competitividad y el contrapunteo y el atipanacuy, siendo éstas el común denominador."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Según nos cuentan algunos pobladores habían momentos de esporádicos enfrentamientos entre diversos bailarines de los diferentes mayordomos, por ocupar y empoderarse de los mejores lugares de baile como el Chaupicalle (calle central), calle Amargura (barrio bajo), Killirpata y Huanupata (barrio alto), y otros lugares y que al enfrentarse no sabían con quién lo hacían, demostrando así que la costumbre era diferente, y dicen: \"una vez finalizada la trifulca se enteraban que se habían enfrentado entre padres con sus hijos o viceversa, con sus mejores amigos, compadres, etc, etc\". Es que el enfrentamiento era improvisado, con las indumentarias o trajes (caretas) puestos, motivo por el cual no se reconocían antes de los enfrentamientos."
+        }
+      ]
+    },
+    {
+      "id": "entrevista-mery-bravo",
+      "titulo": "Una conversación con Mery Bravo, autora de \"Giraldo antabambino\"",
+      "categoria": "Literatura",
+      "fecha": "2026-11-20",
+      "autor": "Redacción Raíces",
+      "imagen": "imagenes/post2/mery.jpg",
+      "resumen": "La profesora Mery Bravo Contreras da el salto al camino literario con un cuento andino que ha identificado a muchas personas en la provincia de Antabamba.",
+      "destacada": true,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "La profesora Mery Bravo Contreras, después de muchos años en las aulas, da el salto hacia el camino literario, con un cuento andino que ha identificado a muchas personas en la provincia de Antabamba. La historia narra la vida de un niño llamado Giraldo que tiene que pasar por muchas dificultades propias de la región andina. En esta pequeña conversación, la autora nos responderá que hay detrás de su primer libro"
+        },
+        {
+          "tipo": "imagen",
+          "src": "imagenes/post2/mery1.jpg"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Cómo nació la idea de escribir tu primer libro?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Quise hacer un aporte a nuestra cultura transmitiendo las vivencias de un niño del. Perú profundo."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Por qué crees que tu libro tuvo buena recepción en toda la provincia de Antabamba?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se identifican con su vida cotidiana, y su identidad"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué significa para ti que tu obra haya llegado a tantas personas de la provincia?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Yo mismo me encargue de llevarlos, hice ese trabajo de llegar hacia ellos para promover el plan lector"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Escribir es creatividad?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Se dice que quedan pocos escritores con creativida ¿a que crees que se deba esto?"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Crees que la motivación por escribir nace en la infancia?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En a la adolecencia"
+        },
+        {
+          "tipo": "imagen",
+          "src": "imagenes/post2/mery2.jpg"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué influencias literarias, docentes o personales marcaron tu forma de escribir?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escritores speruanos como, julio Ramón ribeyro, curó alegría"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Por qué Giraldo no tenía miedo de hacer cosas que muchas veces parecen propias de adultos?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tenía una fuerza de voluntad de salir adelante y progresar"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Fuiste alumna de Giraldo ¿Cómo era Giraldo como profesor? ¿Qué lo distinguía en el aula y en su comunidad?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "era un docente de carácter firme, transmitía confianza y seguriad"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Cómo fue documentar o reconstruir su historia? ¿Recogiste testimonios de su familia, colegas o estudiantes?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Indague en los lugares donde ocurrieron los hechos y a las personas que vivieron junto a él en ese tiempo"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué consejo le darías a los nuevos escritores, sobre todo a docentes que quieren escribir su primer libro?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Que no lo piensen 2 veces, que empiecen a escribir"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Tienes algún nuevo proyecto de escritura o educativo que podamos ver más adelante?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mi segundo libro sobre identidad y cultura."
+        },
+        {
+          "tipo": "imagen",
+          "src": "imagenes/post2/mery3.jpg"
+        }
+      ]
+    }
+  ]
+}
