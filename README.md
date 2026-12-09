@@ -8,13 +8,19 @@ El sitio es dinámico: las noticias y la galería **no están escritas en el HTM
 
 | Archivo | Para qué sirve |
 |---|---|
-| `index.html` | Portada: noticias, buscador, galería, nosotros, equipo y formulario de contacto |
-| `noticia.html` | Plantilla única para todas las noticias (`noticia.html?id=...`) |
+| `index.html` | Portada: solo lo esencial (foto principal, 3 noticias más recientes y destacadas) |
+| `noticias.html` | Todas las noticias, con buscador y filtro por categoría |
+| `noticia.html` | Plantilla única para cada noticia (`noticia.html?id=...`) |
+| `galeria.html` | Galería de fotos con visor |
+| `nosotros.html` | Quiénes somos y el equipo |
+| `contacto.html` | Formulario de contacto |
 | `data/noticias.json` | Todas las noticias |
 | `data/galeria.json` | Fotos de la galería |
-| `js/main.js` | Menú responsivo, animaciones, botón subir y funciones AJAX comunes |
-| `js/inicio.js` | Carga noticias y galería, buscador y filtro por categoría |
+| `js/main.js` | Menú responsivo, página activa del menú, animaciones, botón subir y funciones AJAX comunes |
+| `js/portada.js` | Últimas noticias de la portada |
+| `js/noticias.js` | Lista de noticias, buscador y filtro |
 | `js/noticia.js` | Muestra una noticia según su `id` |
+| `js/galeria.js` | Carga la galería y el visor de fotos |
 | `js/formulario.js` | Validación del formulario con expresiones regulares |
 | `style.css` | Estilos, animaciones CSS3 y diseño responsivo |
 

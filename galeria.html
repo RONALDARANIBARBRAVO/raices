@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Raíces: prensa digital especializada en la cultura de la provincia de Antabamba, Apurímac, Perú.">
+	<title>Galería | Raíces</title>
+
+	<!-- TIPO DE LETRA DE TODA LA PÁGINA -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+	<!-- ENLACE AL ARCHIVO DE ESTILOS (CSS3) -->
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= CABECERA Y MENÚ (igual en todas las páginas) ================= -->
+	<header class="cabecera">
+		<a href="index.html"><img class="logo" src="imagenes/logo/logo.jpg" alt="Logo de Raíces"></a>
+
+		<!-- Botón del menú en celulares (lo abre/cierra jQuery) -->
+		<button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰ Menú</button>
+
+		<!-- Cada pestaña lleva a su propia página. js/main.js marca la página actual. -->
+		<nav aria-label="Navegación principal">
+			<ul class="menu">
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="noticias.html">Noticias</a></li>
+				<li><a href="galeria.html">Galería</a></li>
+				<li><a href="nosotros.html">Nosotros</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</nav>
+	</header>
+
+<!-- ================= CONTENIDO PRINCIPAL ================= -->
+<div class="fondo-contenido">
+	<div class="contenedor">
+	<main>
+		<!-- ===== GALERÍA: se carga con AJAX desde data/galeria.json ===== -->
+		<section>
+			<h1 class="titulo-pagina">Galería</h1>
+			<p>Haz clic en una foto para verla en grande.</p>
+			<div id="lista-galeria" class="galeria">
+				<p class="cargando">Cargando fotos...</p>
+			</div>
+		</section>
+	</main>
+	</div>
+</div>
+
+<!-- Ventana para ver una foto en grande (la abre jQuery) -->
+<div id="visor" class="visor" hidden>
+	<button class="visor-cerrar" aria-label="Cerrar">✕</button>
+	<img src="" alt="">
+	<p class="visor-texto"></p>
+</div>
+
+<!-- Botón para volver arriba -->
+<button id="subir" class="subir" aria-label="Volver arriba">↑</button>
+
+<!-- ================= PIE DE PÁGINA ================= -->
+	<footer>
+		<p>Raíces</p>
+		<p>WhatsApp: +51 946 147 814 | Correo: aranibarbravoronald@gmail.com</p>
+		<nav aria-label="Enlaces del pie de página">
+			<a href="#">Términos y condiciones</a>
+			<a href="#">Política de privacidad</a>
+			<a href="#">Libro de Reclamaciones</a>
+		</nav>
+		<p>&copy; <span class="anio">2026</span> Raíces. Todos los derechos reservados.</p>
+	</footer>
+
+	<!-- jQuery (para AJAX y animaciones) y nuestro JavaScript -->
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/galeria.js"></script>
+</body>
+</html>
