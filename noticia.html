@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Raíces | Noticia</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<!--
+	PLANTILLA ÚNICA PARA TODAS LAS NOTICIAS
+	Se abre así: noticia.html?id=huaylia-antabambina
+	JavaScript lee el "id" de la dirección, busca esa noticia en data/noticias.json
+	y escribe el título, la fecha, las fotos y los párrafos aquí dentro.
+-->
+<body>
+	<header class="cabecera">
+		<a href="index.html"><img class="logo" src="imagenes/logo/logo.jpg" alt="Logo de Raíces"></a>
+		<button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰ Menú</button>
+		<nav aria-label="Navegación principal">
+			<ul class="menu">
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="index.html#noticias">Noticias</a></li>
+				<li><a href="index.html#galeria">Galería</a></li>
+				<li><a href="index.html#nosotros">Nosotros</a></li>
+				<li><a href="index.html#contacto">Contacto</a></li>
+			</ul>
+		</nav>
+	</header>
+
+<div class="fondo-contenido">
+	<div class="contenedor">
+	<main>
+		<article id="noticia" class="post">
+			<p class="cargando">Cargando noticia...</p>
+		</article>
+
+		<section class="relacionadas">
+			<h2>Otras noticias</h2>
+			<div id="otras-noticias" class="lista-noticias"></div>
+		</section>
+	</main>
+
+	<aside aria-label="Noticias destacadas">
+		<h2>Noticias destacadas</h2>
+		<ul id="lista-destacadas"></ul>
+	</aside>
+	</div>
+</div>
+
+<button id="subir" class="subir" aria-label="Volver arriba">↑</button>
+
+	<footer>
+		<p>Raíces</p>
+		<p>WhatsApp: +51 946 147 814 | Correo: aranibarbravoronald@gmail.com</p>
+		<nav aria-label="Enlaces del pie de página">
+			<a href="#">Términos y condiciones</a>
+			<a href="#">Política de privacidad</a>
+			<a href="#">Libro de Reclamaciones</a>
+		</nav>
+		<p>&copy; <span class="anio">2026</span> Raíces. Todos los derechos reservados.</p>
+	</footer>
+
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/noticia.js"></script>
+</body>
+</html>

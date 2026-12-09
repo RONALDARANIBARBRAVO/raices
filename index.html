@@ -1,137 +1,173 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title> Raíces </title>
+	<meta name="description" content="Raíces: prensa digital especializada en la cultura de la provincia de Antabamba, Apurímac, Perú.">
+	<title>Raíces | Prensa cultural de Antabamba</title>
 
-	<!--TIPO DE LETRA DE TODA LA PAGINA-->
-
+	<!-- TIPO DE LETRA DE TODA LA PÁGINA -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
-  	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  	<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
-	
-	<!--ENLACE AL ARCHIVO DE STYLE (CSS -->
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
 
-  	<link rel="stylesheet" href="style.css">
-
-	
-
+	<!-- ENLACE AL ARCHIVO DE ESTILOS (CSS3) -->
+	<link rel="stylesheet" href="style.css">
 </head>
 
-
-<!--CUERPO--><!--CUERPO-->
-<!--CUERPO--><!--CUERPO-->
-<!--CUERPO--><!--CUERPO-->
-<!--CUERPO--><!--CUERPO-->
-
-
 <body>
-<!--CABEZERA Y LOGO-->
-	<header>
-		<img src="imagenes/logo/logo.jpg">
-		<br>
+
+<!-- ================= CABECERA Y MENÚ ================= -->
+	<header class="cabecera">
+		<a href="index.html"><img class="logo" src="imagenes/logo/logo.jpg" alt="Logo de Raíces"></a>
+
+		<!-- Botón del menú en celulares (lo abre/cierra jQuery) -->
+		<button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰ Menú</button>
+
 		<nav aria-label="Navegación principal">
-			<ul>
-				<li><a href="#index.html">Inicio</a></li>
+			<ul class="menu">
+				<li><a href="#inicio">Inicio</a></li>
+				<li><a href="#noticias">Noticias</a></li>
 				<li><a href="#galeria">Galería</a></li>
 				<li><a href="#nosotros">Nosotros</a></li>
-				<li><a href="#equipo">El equipo de Raíces</a></li>
+				<li><a href="#equipo">El equipo</a></li>
+				<li><a href="#contacto">Contacto</a></li>
 			</ul>
 		</nav>
-		
 	</header>
 
-<!--CONTENIDO PRINCIPAL (MAIIN)-->
-<!--====== (MAIIN)=========-->
-<!--====== (MAIIN)=========-->
-
-<div class="fondo-contenido"> <!--color de fondo de la parte del medio-->
+<!-- ================= CONTENIDO PRINCIPAL ================= -->
+<div class="fondo-contenido">
 	<div class="contenedor">
-<main> 
-		<h2> Prensa especializada en cultura al servicio de la Provincia de Antabamba </h2>
-	<article>  
-		<div class="galeria" id= "galeria">
-		 <!-- Sección de fotos -->
-    	 
-        	<img class="foto-principal" src="imagenes/inicio/utupara.jpeg">
-   
-        	
-    </div>
-    </article>
-		 <!-- Link de youtube -->
-    
-    <!-- NUEVO: sección Nosotros -->
-	<article id="nosotros">
-		<h2>Nosotros</h2>
-		<p> Somos presa escrita y digital de la provincia de Antabamba, tierra de tradiciones.
+	<main>
+		<section id="inicio" class="portada animar">
+			<img class="foto-principal" src="imagenes/inicio/utupara.jpeg" alt="Paisaje de Utupara, Antabamba">
+			<h1>Prensa especializada en cultura al servicio de la provincia de Antabamba</h1>
+		</section>
 
-		
+		<!-- ===== NOTICIAS: se cargan con AJAX desde data/noticias.json ===== -->
+		<section id="noticias">
+			<h2>Últimas noticias</h2>
 
-	</ul>
-<!-------- EQIUPO RAICES------->
-	<article id="equipo">
+			<div class="filtros">
+				<input type="search" id="buscador" placeholder="Buscar noticias..." aria-label="Buscar noticias">
+				<select id="filtro-categoria" aria-label="Filtrar por categoría">
+					<option value="todas">Todas las categorías</option>
+				</select>
+			</div>
 
-        <h2>El equipo de Raíces</h2>
-        
-        <ul>
-        	<il> <strong>Juan Araníbar </strong>  - Director </il>
-        	<li> <strong>Ubaldo Araníbar </strong>- Editor  </li>
-        	<li> <strong>Ronald Araníbar </strong>- Diseñador web </li>
-        </ul>
+			<div id="lista-noticias" class="lista-noticias">
+				<p class="cargando">Cargando noticias...</p>
+			</div>
+		</section>
 
-    </article>
+		<!-- ===== GALERÍA: se carga con AJAX desde data/galeria.json ===== -->
+		<section id="galeria">
+			<h2>Galería</h2>
+			<div id="lista-galeria" class="galeria">
+				<p class="cargando">Cargando fotos...</p>
+			</div>
+		</section>
 
-	</article>
-	<article class="post">
-		<h2><a href="post1.html">CALIDAD Y ELEGANCIA EN LA HUAYLIA ANTABAMBINA</a></h2>
-	<p>18 de noviembre de 2026</p>
-	<p>En la provincia de Antabamba-Apurímac-Perú, realizan la festividad de la HUAYLIA, como máxima EXPRESIÓN CULTURAL de los PUEBLOS ANDINOS...</p>
-	<a href="post1.html">Leer más →</a>
-	</article>
+		<section id="nosotros" class="animar">
+			<h2>Nosotros</h2>
+			<p>Somos prensa escrita y digital de la provincia de Antabamba, tierra de tradiciones.
+			Difundimos las costumbres, la música, la literatura y la historia de nuestros pueblos.</p>
+		</section>
 
-	<article class="post">
-		<h2><a href="post2.html">UNA CONVERSACION CON MERY BRAVO, AUTORA DE GIRALDO ANTABAMBINO </a></h2>
-		<p>20 de noviembre de 2026</p>
-		<p>Resumen de dos líneas de la entrevista...</p>
-		<a href="post2.html">Leer más →</a>
-	</article>
+		<section id="equipo" class="animar">
+			<h2>El equipo de Raíces</h2>
+			<ul class="equipo">
+				<li><strong>Juan Araníbar</strong> - Director</li>
+				<li><strong>Ubaldo Araníbar</strong> - Editor</li>
+				<li><strong>Ronald Araníbar</strong> - Diseñador web</li>
+			</ul>
+		</section>
 
-</main>
-<!--------ASIDEEEE-------->
-<!--------ASIDEEEE-------->
-<!--------ASIDEEEE-------->
-	<aside aria label = "Noticias destacadas">
-		<h2> Noticias destacadas</h2>
-		<ul>
-			<li><a href="post2.html">Una entrevista a Mery Bravo, autora del cuento andino: "Giraldo antabambino"</a></li>
-			<li>	
-			<img src="imagenes/post2/mery.jpg" alt="Mery Bravo con niños">
-			</li>
+		<!-- ===== FORMULARIO DE CONTACTO: validado con JavaScript y expresiones regulares ===== -->
+		<section id="contacto" class="animar">
+			<h2>Contáctanos</h2>
+			<p>¿Tienes una historia, una foto o una tradición que quieras compartir? Escríbenos.</p>
 
-			<li> <a href= "post1.html"> Calidad y elegancia en la Huaylia antabambina </a> </li>
-			<li>	
-			<img src="imagenes/post1/pastores1.jpg">
-			</li>
+			<form id="form-contacto" novalidate>
+				<div class="campo">
+					<label for="nombre">Nombre completo</label>
+					<input type="text" id="nombre" name="nombre" placeholder="Ej. María Quispe Huamán">
+					<small class="error"></small>
+				</div>
 
-			
+				<div class="campo">
+					<label for="correo">Correo electrónico</label>
+					<input type="email" id="correo" name="correo" placeholder="Ej. maria@correo.com">
+					<small class="error"></small>
+				</div>
+
+				<div class="campo">
+					<label for="telefono">Celular (Perú)</label>
+					<input type="tel" id="telefono" name="telefono" placeholder="Ej. 987654321">
+					<small class="error"></small>
+				</div>
+
+				<div class="campo">
+					<label for="asunto">Asunto</label>
+					<select id="asunto" name="asunto">
+						<option value="">-- Elige una opción --</option>
+						<option value="noticia">Enviar una noticia</option>
+						<option value="publicidad">Publicidad</option>
+						<option value="sugerencia">Sugerencia</option>
+						<option value="otro">Otro</option>
+					</select>
+					<small class="error"></small>
+				</div>
+
+				<div class="campo">
+					<label for="mensaje">Mensaje</label>
+					<textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje (mínimo 20 caracteres)"></textarea>
+					<small class="error"></small>
+				</div>
+
+				<button type="submit" class="boton">Enviar mensaje</button>
+				<p id="form-exito" class="exito" hidden></p>
+			</form>
+		</section>
+	</main>
+
+	<!-- ===== ASIDE: noticias destacadas (también desde el JSON) ===== -->
+	<aside aria-label="Noticias destacadas">
+		<h2>Noticias destacadas</h2>
+		<ul id="lista-destacadas">
+			<li class="cargando">Cargando...</li>
 		</ul>
 	</aside>
 	</div>
 </div>
 
-	<!-------- PIE DE PAGINA ------->
+<!-- Ventana para ver una foto en grande (la abre jQuery) -->
+<div id="visor" class="visor" hidden>
+	<button class="visor-cerrar" aria-label="Cerrar">✕</button>
+	<img src="" alt="">
+	<p class="visor-texto"></p>
+</div>
 
+<!-- Botón para volver arriba -->
+<button id="subir" class="subir" aria-label="Volver arriba">↑</button>
+
+<!-- ================= PIE DE PÁGINA ================= -->
 	<footer>
-		<p> Raíces</p>
+		<p>Raíces</p>
 		<p>WhatsApp: +51 946 147 814 | Correo: aranibarbravoronald@gmail.com</p>
 		<nav aria-label="Enlaces del pie de página">
 			<a href="#">Términos y condiciones</a>
 			<a href="#">Política de privacidad</a>
 			<a href="#">Libro de Reclamaciones</a>
 		</nav>
-		<p>&copy; 2026 Raices. Todos los derechos reservados.</p>
+		<p>&copy; <span class="anio">2026</span> Raíces. Todos los derechos reservados.</p>
 	</footer>
 
+	<!-- jQuery (para AJAX y animaciones) y nuestro JavaScript -->
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/inicio.js"></script>
+	<script src="js/formulario.js"></script>
 </body>
 </html>

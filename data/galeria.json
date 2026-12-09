@@ -1,0 +1,29 @@
+{
+  "fotos": [
+    {
+      "src": "imagenes/inicio/utupara.jpeg",
+      "titulo": "Utupara",
+      "descripcion": "Paisaje de la provincia de Antabamba"
+    },
+    {
+      "src": "imagenes/pastores1.jpg",
+      "titulo": "Pastores de la Huaylia",
+      "descripcion": "Bailarines durante la festividad"
+    },
+    {
+      "src": "imagenes/pastores2.jpg",
+      "titulo": "Huaylia antabambina",
+      "descripcion": "Competencia de cuadrillas por barrio"
+    },
+    {
+      "src": "imagenes/mujeres1.jpg",
+      "titulo": "Mujeres antabambinas",
+      "descripcion": "Vestimenta tradicional"
+    },
+    {
+      "src": "imagenes/post2/mery.jpg",
+      "titulo": "Mery Bravo",
+      "descripcion": "La autora con niños de la provincia"
+    }
+  ]
+}
