@@ -87,25 +87,18 @@ $(function () {
 		$(".menu").stop(true, true).slideToggle(250);
 	});
 
-	// Al elegir una opción en el celular, se cierra el menú
-	$(".menu a").on("click", function () {
-		if ($(".boton-menu").is(":visible")) {
-			$(".menu").slideUp(250);
-			$(".boton-menu").attr("aria-expanded", "false");
-		}
-	});
-
 	// Si se agranda la ventana, el menú vuelve a mostrarse siempre
 	$(window).on("resize", function () {
 		if (!$(".boton-menu").is(":visible")) $(".menu").removeAttr("style");
 	});
 
-	// ----- Desplazamiento suave a las secciones (#noticias, #galeria...) -----
-	$('a[href^="#"]').on("click", function (e) {
-		var destino = $(this).attr("href");
-		if (destino.length > 1 && $(destino).length) {
-			e.preventDefault();
-			$("html, body").animate({ scrollTop: $(destino).offset().top - 10 }, 600);
+	// ----- Marca en el menú la página en la que estamos -----
+	// (noticia.html cuenta como parte de "Noticias")
+	var paginaActual = window.location.pathname.split("/").pop() || "index.html";
+	if (paginaActual === "noticia.html") paginaActual = "noticias.html";
+	$(".menu a").each(function () {
+		if ($(this).attr("href") === paginaActual) {
+			$(this).addClass("activo").attr("aria-current", "page");
 		}
 	});
 

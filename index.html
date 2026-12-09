@@ -17,21 +17,21 @@
 
 <body>
 
-<!-- ================= CABECERA Y MENÚ ================= -->
+<!-- ================= CABECERA Y MENÚ (igual en todas las páginas) ================= -->
 	<header class="cabecera">
 		<a href="index.html"><img class="logo" src="imagenes/logo/logo.jpg" alt="Logo de Raíces"></a>
 
 		<!-- Botón del menú en celulares (lo abre/cierra jQuery) -->
 		<button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰ Menú</button>
 
+		<!-- Cada pestaña lleva a su propia página. js/main.js marca la página actual. -->
 		<nav aria-label="Navegación principal">
 			<ul class="menu">
-				<li><a href="#inicio">Inicio</a></li>
-				<li><a href="#noticias">Noticias</a></li>
-				<li><a href="#galeria">Galería</a></li>
-				<li><a href="#nosotros">Nosotros</a></li>
-				<li><a href="#equipo">El equipo</a></li>
-				<li><a href="#contacto">Contacto</a></li>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="noticias.html">Noticias</a></li>
+				<li><a href="galeria.html">Galería</a></li>
+				<li><a href="nosotros.html">Nosotros</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
 			</ul>
 		</nav>
 	</header>
@@ -40,99 +40,23 @@
 <div class="fondo-contenido">
 	<div class="contenedor">
 	<main>
-		<section id="inicio" class="portada animar">
+		<!-- PORTADA: solo lo esencial -->
+		<section class="portada animar">
 			<img class="foto-principal" src="imagenes/inicio/utupara.jpeg" alt="Paisaje de Utupara, Antabamba">
 			<h1>Prensa especializada en cultura al servicio de la provincia de Antabamba</h1>
 		</section>
 
-		<!-- ===== NOTICIAS: se cargan con AJAX desde data/noticias.json ===== -->
-		<section id="noticias">
-			<h2>Últimas noticias</h2>
-
-			<div class="filtros">
-				<input type="search" id="buscador" placeholder="Buscar noticias..." aria-label="Buscar noticias">
-				<select id="filtro-categoria" aria-label="Filtrar por categoría">
-					<option value="todas">Todas las categorías</option>
-				</select>
-			</div>
-
-			<div id="lista-noticias" class="lista-noticias">
+		<!-- Últimas 3 noticias (AJAX desde data/noticias.json) -->
+		<section>
+			<h2>Lo más reciente</h2>
+			<div id="ultimas-noticias" class="lista-noticias">
 				<p class="cargando">Cargando noticias...</p>
 			</div>
-		</section>
-
-		<!-- ===== GALERÍA: se carga con AJAX desde data/galeria.json ===== -->
-		<section id="galeria">
-			<h2>Galería</h2>
-			<div id="lista-galeria" class="galeria">
-				<p class="cargando">Cargando fotos...</p>
-			</div>
-		</section>
-
-		<section id="nosotros" class="animar">
-			<h2>Nosotros</h2>
-			<p>Somos prensa escrita y digital de la provincia de Antabamba, tierra de tradiciones.
-			Difundimos las costumbres, la música, la literatura y la historia de nuestros pueblos.</p>
-		</section>
-
-		<section id="equipo" class="animar">
-			<h2>El equipo de Raíces</h2>
-			<ul class="equipo">
-				<li><strong>Juan Araníbar</strong> - Director</li>
-				<li><strong>Ubaldo Araníbar</strong> - Editor</li>
-				<li><strong>Ronald Araníbar</strong> - Diseñador web</li>
-			</ul>
-		</section>
-
-		<!-- ===== FORMULARIO DE CONTACTO: validado con JavaScript y expresiones regulares ===== -->
-		<section id="contacto" class="animar">
-			<h2>Contáctanos</h2>
-			<p>¿Tienes una historia, una foto o una tradición que quieras compartir? Escríbenos.</p>
-
-			<form id="form-contacto" novalidate>
-				<div class="campo">
-					<label for="nombre">Nombre completo</label>
-					<input type="text" id="nombre" name="nombre" placeholder="Ej. María Quispe Huamán">
-					<small class="error"></small>
-				</div>
-
-				<div class="campo">
-					<label for="correo">Correo electrónico</label>
-					<input type="email" id="correo" name="correo" placeholder="Ej. maria@correo.com">
-					<small class="error"></small>
-				</div>
-
-				<div class="campo">
-					<label for="telefono">Celular (Perú)</label>
-					<input type="tel" id="telefono" name="telefono" placeholder="Ej. 987654321">
-					<small class="error"></small>
-				</div>
-
-				<div class="campo">
-					<label for="asunto">Asunto</label>
-					<select id="asunto" name="asunto">
-						<option value="">-- Elige una opción --</option>
-						<option value="noticia">Enviar una noticia</option>
-						<option value="publicidad">Publicidad</option>
-						<option value="sugerencia">Sugerencia</option>
-						<option value="otro">Otro</option>
-					</select>
-					<small class="error"></small>
-				</div>
-
-				<div class="campo">
-					<label for="mensaje">Mensaje</label>
-					<textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje (mínimo 20 caracteres)"></textarea>
-					<small class="error"></small>
-				</div>
-
-				<button type="submit" class="boton">Enviar mensaje</button>
-				<p id="form-exito" class="exito" hidden></p>
-			</form>
+			<p class="ver-todo"><a class="boton" href="noticias.html">Ver todas las noticias →</a></p>
 		</section>
 	</main>
 
-	<!-- ===== ASIDE: noticias destacadas (también desde el JSON) ===== -->
+	<!-- ===== ASIDE: noticias destacadas (se cargan desde el JSON) ===== -->
 	<aside aria-label="Noticias destacadas">
 		<h2>Noticias destacadas</h2>
 		<ul id="lista-destacadas">
@@ -140,13 +64,6 @@
 		</ul>
 	</aside>
 	</div>
-</div>
-
-<!-- Ventana para ver una foto en grande (la abre jQuery) -->
-<div id="visor" class="visor" hidden>
-	<button class="visor-cerrar" aria-label="Cerrar">✕</button>
-	<img src="" alt="">
-	<p class="visor-texto"></p>
 </div>
 
 <!-- Botón para volver arriba -->
@@ -167,7 +84,6 @@
 	<!-- jQuery (para AJAX y animaciones) y nuestro JavaScript -->
 	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 	<script src="js/main.js"></script>
-	<script src="js/inicio.js"></script>
-	<script src="js/formulario.js"></script>
+	<script src="js/portada.js"></script>
 </body>
 </html>

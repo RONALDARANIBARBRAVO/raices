@@ -1,6 +1,6 @@
 /* =========================================================
-   inicio.js  -  Página principal (index.html)
-   Carga noticias y galería con AJAX + JSON, y permite
+   noticias.js  -  Página de noticias (noticias.html)
+   Carga todas las noticias con AJAX + JSON y permite
    buscar y filtrar sin recargar la página.
    ========================================================= */
 
@@ -8,7 +8,6 @@ $(function () {
 
 	var todasLasNoticias = [];
 
-	// ===== 1. NOTICIAS =====
 	cargarNoticias()
 		.done(function (noticias) {
 			todasLasNoticias = noticias;
@@ -58,35 +57,4 @@ $(function () {
 	}
 	$("#buscador").on("input", filtrar);
 	$("#filtro-categoria").on("change", filtrar);
-
-	// ===== 2. GALERÍA =====
-	$.getJSON("data/galeria.json")
-		.done(function (datos) {
-			var $galeria = $("#lista-galeria").empty();
-			$.each(datos.fotos, function (i, foto) {
-				$('<figure class="foto">' +
-					'<img src="' + escaparHTML(foto.src) + '" alt="' + escaparHTML(foto.titulo) + '" loading="lazy">' +
-					'<figcaption>' + escaparHTML(foto.titulo) + '</figcaption>' +
-				'</figure>')
-					.data("foto", foto)
-					.appendTo($galeria);
-			});
-		})
-		.fail(function () {
-			mostrarErrorCarga($("#lista-galeria"));
-		});
-
-	// Visor: al hacer clic en una foto se abre en grande
-	$("#lista-galeria").on("click", ".foto", function () {
-		var foto = $(this).data("foto");
-		$("#visor img").attr({ src: foto.src, alt: foto.titulo });
-		$("#visor .visor-texto").text(foto.titulo + " - " + foto.descripcion);
-		$("#visor").removeAttr("hidden").hide().fadeIn(300);
-	});
-	$("#visor").on("click", function (e) {
-		if (e.target === this || $(e.target).hasClass("visor-cerrar")) $(this).fadeOut(300);
-	});
-	$(document).on("keydown", function (e) {
-		if (e.key === "Escape") $("#visor").fadeOut(300);
-	});
 });

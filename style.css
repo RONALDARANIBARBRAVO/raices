@@ -87,7 +87,9 @@ a:hover { color: var(--acento-oscuro); }
 	background: var(--acento);
 	transition: width 0.3s ease;
 }
-.menu a:hover::after { width: 100%; }
+.menu a:hover::after,
+.menu a.activo::after { width: 100%; }
+.menu a.activo { color: var(--acento); font-weight: 700; }
 
 /* ================= CONTENEDOR: main + aside ================= */
 .fondo-contenido {
@@ -104,6 +106,8 @@ a:hover { color: var(--acento-oscuro); }
 	align-items: flex-start;
 }
 .contenedor main { flex: 1; min-width: 0; }
+/* Páginas sin aside (galería, nosotros, contacto): contenido centrado y más angosto */
+.contenedor main:only-child { max-width: 900px; margin: 0 auto; }
 .contenedor aside {
 	width: 280px;
 	flex-shrink: 0;
@@ -128,6 +132,18 @@ main h2 { font-size: 28px; border-bottom: 3px solid var(--acento); display: inli
 	box-shadow: var(--sombra);
 }
 .portada h1 { font-size: 1.6rem; max-width: 800px; margin: 0 auto; }
+
+/* Título principal de cada página interna */
+.titulo-pagina {
+	font-size: 2rem;
+	margin-top: 10px;
+	border-bottom: 3px solid var(--acento);
+	display: inline-block;
+	padding-bottom: 4px;
+}
+.ver-todo { text-align: center; margin-top: 30px; }
+.ver-todo .boton { display: inline-block; text-decoration: none; }
+.ver-todo .boton:hover { color: var(--blanco); }
 
 /* ================= BUSCADOR Y FILTRO ================= */
 .filtros {
@@ -416,6 +432,7 @@ body > footer a { color: var(--texto); margin: 0 10px; font-size: 1rem; }
 		border-radius: 8px;
 	}
 	.menu li a { display: block; padding: 12px; border-bottom: 1px solid #eee; }
+	.titulo-pagina { font-size: 1.5rem; }
 	.menu a::after { display: none; }
 
 	.portada h1 { font-size: 1.25rem; }

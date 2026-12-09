@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Raíces: prensa digital especializada en la cultura de la provincia de Antabamba, Apurímac, Perú.">
+	<title>Contacto | Raíces</title>
+
+	<!-- TIPO DE LETRA DE TODA LA PÁGINA -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+	<!-- ENLACE AL ARCHIVO DE ESTILOS (CSS3) -->
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= CABECERA Y MENÚ (igual en todas las páginas) ================= -->
+	<header class="cabecera">
+		<a href="index.html"><img class="logo" src="imagenes/logo/logo.jpg" alt="Logo de Raíces"></a>
+
+		<!-- Botón del menú en celulares (lo abre/cierra jQuery) -->
+		<button class="boton-menu" aria-label="Abrir menú" aria-expanded="false">☰ Menú</button>
+
+		<!-- Cada pestaña lleva a su propia página. js/main.js marca la página actual. -->
+		<nav aria-label="Navegación principal">
+			<ul class="menu">
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="noticias.html">Noticias</a></li>
+				<li><a href="galeria.html">Galería</a></li>
+				<li><a href="nosotros.html">Nosotros</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</nav>
+	</header>
+
+<!-- ================= CONTENIDO PRINCIPAL ================= -->
+<div class="fondo-contenido">
+	<div class="contenedor">
+	<main>
+		<!-- ===== FORMULARIO DE CONTACTO: validado con JavaScript y expresiones regulares ===== -->
+		<section>
+			<h1 class="titulo-pagina">Contáctanos</h1>
+			<p>¿Tienes una historia, una foto o una tradición que quieras compartir? Escríbenos.</p>
+
+			<form id="form-contacto" novalidate>
+				<div class="campo">
+					<label for="nombre">Nombre completo</label>
+					<input type="text" id="nombre" name="nombre" placeholder="Ej. María Quispe Huamán">
+					<small class="error"></small>
+				</div>
+
+				<div class="campo">
+					<label for="correo">Correo electrónico</label>
+					<input type="email" id="correo" name="correo" placeholder="Ej. maria@correo.com">
+					<small class="error"></small>
+				</div>
+
+				<div class="campo">
+					<label for="telefono">Celular (Perú)</label>
+					<input type="tel" id="telefono" name="telefono" placeholder="Ej. 987654321">
+					<small class="error"></small>
+				</div>
+
+				<div class="campo">
+					<label for="asunto">Asunto</label>
+					<select id="asunto" name="asunto">
+						<option value="">-- Elige una opción --</option>
+						<option value="noticia">Enviar una noticia</option>
+						<option value="publicidad">Publicidad</option>
+						<option value="sugerencia">Sugerencia</option>
+						<option value="otro">Otro</option>
+					</select>
+					<small class="error"></small>
+				</div>
+
+				<div class="campo">
+					<label for="mensaje">Mensaje</label>
+					<textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje (mínimo 20 caracteres)"></textarea>
+					<small class="error"></small>
+				</div>
+
+				<button type="submit" class="boton">Enviar mensaje</button>
+				<p id="form-exito" class="exito" hidden></p>
+			</form>
+		</section>
+	</main>
+	</div>
+</div>
+
+<!-- Botón para volver arriba -->
+<button id="subir" class="subir" aria-label="Volver arriba">↑</button>
+
+<!-- ================= PIE DE PÁGINA ================= -->
+	<footer>
+		<p>Raíces</p>
+		<p>WhatsApp: +51 946 147 814 | Correo: aranibarbravoronald@gmail.com</p>
+		<nav aria-label="Enlaces del pie de página">
+			<a href="#">Términos y condiciones</a>
+			<a href="#">Política de privacidad</a>
+			<a href="#">Libro de Reclamaciones</a>
+		</nav>
+		<p>&copy; <span class="anio">2026</span> Raíces. Todos los derechos reservados.</p>
+	</footer>
+
+	<!-- jQuery (para AJAX y animaciones) y nuestro JavaScript -->
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/formulario.js"></script>
+</body>
+</html>
